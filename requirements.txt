@@ -1,0 +1,7 @@
+streamlit
+numpy
+tensorflow==2.13.0
+pillow
+transformers
+torch
+reportlab
