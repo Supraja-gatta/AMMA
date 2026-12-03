@@ -1,8 +1,9 @@
 streamlit
-pandas
-numpy
+tensorflow==2.15.1
+keras==2.15.0
+numpy<2
 Pillow
-tensorflow
+pandas
 scikit-learn
 matplotlib
 reportlab
