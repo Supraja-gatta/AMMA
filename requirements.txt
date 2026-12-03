@@ -6,3 +6,6 @@ tensorflow
 scikit-learn
 matplotlib
 reportlab
+wikipedia
+transformers
+torch
